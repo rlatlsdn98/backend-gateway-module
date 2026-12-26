@@ -1,0 +1,15 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+
+spring:
+  application:
+    name: backend-gateway-module
+  http:
+    clients:
+      connect-timeout: 2s
+      read-timeout: 8s
+      redirects: dont-follow
+
+auth:
+  base-url: ${AUTH_BASE_URL:http://127.0.0.1:8081}
